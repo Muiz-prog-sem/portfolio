@@ -1,4 +1,4 @@
-import {SiReact, SiTailwindcss, SiLaravel, SiPhp, SiMysql, SiJavascript, SiVite, SiNginx, SiGit, SiLinux} from "react-icons/si";
+import {SiReact, SiTailwindcss, SiLaravel, SiPhp, SiMysql, SiJavascript, SiVite, SiNginx, SiGit, SiLinux, SiGithub} from "react-icons/si";
 
 export const profile = {
   name: "Muiz",
@@ -7,8 +7,7 @@ export const profile = {
   location: "Malaysia",
   email: "mmuizzuddin123@gmail.com",
   socials: [
-    { label: "GitHub", href: "https://github.com/" },
-    { label: "LinkedIn", href: "https://linkedin.com/" },
+    { label: "GitHub", href: "https://github.com/Muiz-prog-sem" },
   ],
 };
 
@@ -34,6 +33,7 @@ export const stack = [
   { name: "Nginx", icon: SiNginx, color: "#009639" },
   { name: "Git", icon: SiGit, color: "#F05032" },
   { name: "Linux", icon: SiLinux, color: "#FCC624" },
+  { name: "GitHub", icon: SiGithub, color: "#2b3137"}
 ];
 
 export const experience = [

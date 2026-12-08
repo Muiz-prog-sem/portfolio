@@ -4,6 +4,8 @@ import ProjectCard from "../components/ProjectCard.jsx";
 import { profile, education, skills, stack, experience, projects } from "../data.js";
 
 export default function Home() {
+  const GitHubIcon = stack[10].icon;
+
   return (
     <>
       {/* Hero */}
@@ -19,6 +21,7 @@ export default function Home() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link to="/projects" className="rounded-full bg-indigo-500 px-7 py-3 font-semibold text-white transition hover:bg-indigo-400">View projects</Link>
           <a href={`mailto:${profile.email}`} className="rounded-full border border-white/15 px-7 py-3 font-semibold text-white transition hover:bg-white/10">Get in touch</a>
+          <a href={profile.socials[0].href} target="_blank" className="rounded-full border border-white/15 px-7 py-3 font-semibold text-white transition hover:bg-white/10"><GitHubIcon size={24}></GitHubIcon></a>
         </div>
       </section>
 
