@@ -48,6 +48,7 @@ export const experience = [
       "Develop and enhance business functionalities involving customer management, booking records, credit management, treatment history, sales transactions and inventory management, improving record accuracy and booking turnaround.",
       "Troubleshoot application defects, investigate database discrepancies and resolve system, network and workplace IT equipment issues to ensure business continuity with minimal downtime.",
       "Coordinate with third-party vendors for IT equipment and services, including laptop rentals, printer maintenance and access control systems while managing IT assets and maintaining equipment records.",
+      "Perform system requirements among staffs, provide technical support and train staffs regarding new features or enhancement of the system."
     ],
   },
   {
